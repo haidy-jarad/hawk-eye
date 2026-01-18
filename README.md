@@ -472,9 +472,6 @@ enableAutoRefresh(30); // Refresh every 30 seconds
 - Verify `/api/alert-details.php` is accessible
 - Check database connection
 
-## 📝 License
-
-This project is licensed under the MIT License.
 
 ## 🤝 Contributing
 
