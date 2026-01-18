@@ -20,6 +20,11 @@ The dashboard can trigger firewall actions (block/unblock) as a response layer b
 ![PHP](https://img.shields.io/badge/PHP-8.0+-777BB4?logo=php)
 ![MySQL](https://img.shields.io/badge/MySQL-5.7+-4479A1?logo=mysql)
 
+## 📄 License
+All rights reserved © 2026 Haidy Jarad.
+No permission is granted to use, copy, modify, or distribute this project without explicit written permission.
+
+
 ## ✨ Features
 
 - **Real-time Alert Monitoring** - Receive and display Falco Sidekick webhooks
