@@ -1,0 +1,327 @@
+/* Hawk Eye Dashboard - Custom Styles */
+
+/* Smooth Transitions */
+* {
+    transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Loading Shimmer Effect */
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+.loading-shimmer {
+    animation: shimmer 2s infinite;
+    background: linear-gradient(
+        to right,
+        rgba(179, 196, 188, 0.05) 0%,
+        rgba(179, 196, 188, 0.15) 20%,
+        rgba(179, 196, 188, 0.05) 40%,
+        rgba(179, 196, 188, 0.05) 100%
+    );
+    background-size: 1000px 100%;
+}
+
+/* Hover Scale Effects */
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.hover-scale-sm {
+    transition: transform 0.2s ease;
+}
+
+.hover-scale-sm:hover {
+    transform: scale(1.1);
+}
+
+/* Hover Lift Effect */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(3, 61, 32, 0.4), 0 0 32px rgba(179, 196, 188, 0.1);
+}
+
+/* Pulse Animation for Critical Alerts */
+@keyframes pulse-danger {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.6;
+    }
+}
+
+.pulse-danger {
+    animation: pulse-danger 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Stat Card Animation */
+.stat-card {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.stat-card:nth-child(1) { animation-delay: 0.1s; }
+.stat-card:nth-child(2) { animation-delay: 0.2s; }
+.stat-card:nth-child(3) { animation-delay: 0.3s; }
+.stat-card:nth-child(4) { animation-delay: 0.4s; }
+
+/* Table Row Hover Effect */
+.alert-row {
+    transition: all 0.2s ease;
+}
+
+.alert-row:hover {
+    background: rgba(3, 61, 32, 0.2);
+    box-shadow: inset 2px 0 0 rgba(179, 196, 188, 0.5);
+}
+
+/* Modal Animation */
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.modal-content {
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+/* Counter Animation */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.counter {
+    animation: countUp 0.8s ease-out;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(179, 196, 188, 0.3);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(179, 196, 188, 0.5);
+}
+
+/* Focus States */
+input:focus,
+select:focus,
+button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(179, 196, 188, 0.1);
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #B3C4BC 0%, #033D20 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Badge Pulse */
+@keyframes badge-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 6px rgba(239, 68, 68, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+    }
+}
+
+.badge-critical {
+    animation: badge-pulse 2s infinite;
+}
+
+/* Skeleton Loading */
+.skeleton {
+    background: linear-gradient(
+        90deg,
+        rgba(179, 196, 188, 0.05) 25%,
+        rgba(179, 196, 188, 0.15) 50%,
+        rgba(179, 196, 188, 0.05) 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+/* Smooth Page Transitions */
+body {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Button Ripple Effect */
+@keyframes ripple {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+button {
+    position: relative;
+    overflow: hidden;
+}
+
+button::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    background: rgba(179, 196, 188, 0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.5s, opacity 0.5s;
+}
+
+button:active::after {
+    transform: translate(-50%, -50%) scale(4);
+    opacity: 0;
+}
+
+/* Glow Effect for Important Elements */
+.glow-primary {
+    box-shadow: 0 0 20px rgba(3, 61, 32, 0.4);
+}
+
+.glow-secondary {
+    box-shadow: 0 0 20px rgba(179, 196, 188, 0.3);
+}
+
+/* Tooltip */
+[title] {
+    cursor: help;
+    position: relative;
+}
+
+/* Backdrop Blur */
+.backdrop-blur-custom {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Text Selection */
+::selection {
+    background-color: rgba(179, 196, 188, 0.3);
+    color: #B3C4BC;
+}
+
+/* Loading Spinner */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.spinner {
+    animation: spin 1s linear infinite;
+}
+
+/* Accessibility - Focus Visible */
+*:focus-visible {
+    outline: 2px solid #B3C4BC;
+    outline-offset: 2px;
+}
+
+/* Smooth Anchor Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Premium Shadow */
+.shadow-premium {
+    box-shadow: 
+        0 4px 6px -1px rgba(0, 0, 0, 0.3),
+        0 2px 4px -1px rgba(0, 0, 0, 0.2),
+        0 0 0 1px rgba(179, 196, 188, 0.1);
+}
+
+/* Card Border Glow */
+@keyframes border-glow {
+    0%, 100% {
+        border-color: rgba(179, 196, 188, 0.2);
+    }
+    50% {
+        border-color: rgba(179, 196, 188, 0.4);
+    }
+}
+
+.border-glow {
+    animation: border-glow 3s ease-in-out infinite;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+}

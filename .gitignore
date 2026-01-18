@@ -1,0 +1,9 @@
+.env
+.DS_Store
+Thumbs.db
+*.log
+vendor/
+/src/env.php
+/public/api/firewall_action.php
+
+
